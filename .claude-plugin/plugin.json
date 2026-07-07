@@ -1,0 +1,17 @@
+{
+  "name": "styfinity",
+  "displayName": "Styfinity — 20 B2B Outbound Skills",
+  "version": "1.0.0",
+  "description": "Twenty B2B outbound skills for GTM engineers. Build a canonical buyer brief once, then write signal-led cold emails, LinkedIn DMs, and call scripts, run multi-touch follow-ups, and diagnose pipeline and reply rates. A SessionStart hook loads your brief into every session automatically, so you never re-explain your ICP again.",
+  "author": {
+    "name": "Josh Stylianou",
+    "email": "joshua@styfinity.com",
+    "url": "https://styfinity.com"
+  },
+  "homepage": "https://styfinity.com",
+  "repository": "https://github.com/styfinity/styfinity-skills",
+  "license": "MIT",
+  "keywords": ["sales", "outbound", "outreach", "b2b", "gtm", "cold-email", "linkedin", "pipeline", "revenue"],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

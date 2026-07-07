@@ -1,0 +1,22 @@
+{
+  "name": "styfinity",
+  "owner": {
+    "name": "Josh Stylianou",
+    "email": "joshua@styfinity.com",
+    "url": "https://styfinity.com"
+  },
+  "metadata": {
+    "description": "Styfinity's free B2B outbound skills for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "styfinity",
+      "source": "./",
+      "description": "Twenty B2B outbound skills + a SessionStart brief-loader for GTM engineers.",
+      "version": "1.0.0",
+      "author": { "name": "Josh Stylianou", "url": "https://styfinity.com" },
+      "keywords": ["sales", "outbound", "b2b", "gtm"]
+    }
+  ]
+}
